@@ -1,0 +1,7 @@
+interpolation,year,share_percent_at_22,product_points_a_year,printed_input_used_instead
+linear in the rate,2032,46.80,0.6403,0.50
+linear in the rate,2033,49.03,0.6708,0.50
+linear in the rate,2034,51.16,0.6998,0.50
+linear in log(1 - rate),2032,46.31,0.6335,0.50
+linear in log(1 - rate),2033,48.53,0.6639,0.50
+linear in log(1 - rate),2034,50.65,0.6929,0.50

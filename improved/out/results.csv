@@ -1,0 +1,5 @@
+result,this_work,printed,note_page,rounds_to_printed
+baseline,0.684000,0.68,11,yes
+low_end,0.065484,0.07,11,yes
+high_end,1.240320,1.24,11,yes
+average_of_three_studies,40.266667,40,10,yes

@@ -1,0 +1,13 @@
+PASS  1. quotes found on their pages  (13 inputs, 4 results, missing 0)
+PASS  1. typed value is in its quote  (13 of 13)
+PASS  1. each baseline value is under its own term in the equation  (4 of 4)
+PASS  2. rule passes with the printed inputs
+PASS  2. rule fails with LaborShareAI at 0.576  (product 0.691)
+PASS  2. rule fails with ProfitableAI at 0.48  (product 0.657)
+PASS  3. all curves start near the printed 23 percent  (23.5)
+PASS  3. 50 percent curve is near half in 2026  (49.5)
+PASS  3. 50 percent curve is near 80 in 2032  (82.8)
+PASS  3. 10 percent curve is under half in 2042  (43.03)
+PASS  4. picture in the note, 51 points, within 1.5  (51 points, picture 1910 x 828 pixels, one pixel is 0.16 points, largest gap 0.09 at 50 percent, 2039)
+ALL PASS
+PASS  second route equal at six decimals

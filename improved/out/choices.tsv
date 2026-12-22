@@ -1,0 +1,10 @@
+id	choice	default taken	from	stated by the authors?	to confirm
+K1	main output	the baseline 0.68 percentage points a year of extra TFP growth, section 3.5, page 11	project lead	yes, called a baseline (page 11) and a median (pages 1, 2 and 14)	no
+K2	match rule	the product rounds to the printed 0.68 (0.675 to 0.685) and is positive. The 4 percent band (0.653 to 0.707) is weaker and is reported only	this work	not applicable	yes
+K3	geography of the main number	taken as it is. The note calls the 60 percent a US share on page 6 and a share for developed countries on page 11	this work	not settled in the note	yes
+K4	the four inputs	typed as the note prints them. None is replaced by a reading or by a value computed from data	this work	yes, all four on page 11	no
+K5	inputs recomputed from other studies' packages (labor share, 40 percent gain)	not done	this work (optional)	not applicable	yes
+K6	ends of the range	low end = the four low values, high end = the four high values. The labor share is 0.57 in both	this work	"taking into account all the value intervals" (page 11). The combination is not written out	no
+K7	unit	product x 100 (percent) / 10 (years) = product x 10	note, page 11 (x10)	yes. The division by ten years is simple, not compounded	no
+K8	reading of the cost curves for a 22 percent decline	six variants: 2032, 2033, 2034, each by two interpolations. None is chosen	this work	no: neither the start year nor the interpolation is stated	no
+K9	25 percent for customer service in the average of three studies	25, as the note settles on	note, page 10	yes, "in the order of +25%"	no

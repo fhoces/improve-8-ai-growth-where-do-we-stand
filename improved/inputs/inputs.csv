@@ -1,0 +1,14 @@
+term,role,value,note_page,quote,source_study_as_the_note_names_it
+ExpAI,baseline,0.60,11,0.60,Pizzinelli et al. (2023)
+ProfitableAI,baseline,0.50,11,0.50,Svanberg et al. (2024) at the 22% decline of Besiroglu and Hobbhahn (2022)
+LaborCostSavingsAI,baseline,0.40,11,0.40,"Peng et al. (2023), Noy and Zhang (2023), Brynjolfsson et al. (2023)"
+LaborShareAI,all,0.57,11,value of 0.57,Acemoglu (2024)
+ExpAI,low,0.185,7,[0.185; 0.68],Gmyrek et al. (2023)
+ExpAI,high,0.68,7,[0.185; 0.68],Pizzinelli et al. (2023)
+ProfitableAI,low,0.23,10,[0.23; 0.8],Svanberg et al. (2024)
+ProfitableAI,high,0.80,10,[0.23; 0.8],Svanberg et al. (2024)
+LaborCostSavingsAI,low,0.27,11,[0.27; 0.4],Acemoglu (2024)
+LaborCostSavingsAI,high,0.40,11,[0.27; 0.4],"Peng et al. (2023), Noy and Zhang (2023), Brynjolfsson et al. (2023)"
+study_gain,programmers,55.8,10,+55.8% for programmers,Peng et al. (2023)
+study_gain,analysts,40,10,+40% gain for analysts,Noy and Zhang (2023)
+study_gain,customer_service,25,10,in the order of +25%,Brynjolfsson et al. (2023)
