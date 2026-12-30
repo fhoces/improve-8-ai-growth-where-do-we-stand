@@ -127,3 +127,7 @@ sh run_all.sh <AI-and-Growth-Aghion-Bunel.pdf> "<2024-01-18 Beyond_AI_Exposure.p
 - improved/ (the files of this work): `README.md`; `run_all.sh`; `code/`, the two scripts; `inputs/`, the typed values, the
   printed results and the list of sources; `test/`, the checks and the second computation; `out/`, the results, the curves, the
   six variants, the choices and the output of the checks.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
