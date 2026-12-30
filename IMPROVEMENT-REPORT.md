@@ -5,8 +5,8 @@
 | Study | AI and Growth: Where Do We Stand? |
 | Authors | Philippe Aghion and Simon Bunel, 2024 |
 | Version used | Note of June 2024, 16 pages, https://www.frbsf.org/wp-content/uploads/AI-and-Growth-Aghion-Bunel.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7 (our code): code exists and gives the printed number, and all four inputs are taken as printed |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6 (our code): code exists and gives the printed number, and all four inputs are taken as printed |
 | Date | 22 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (code, checks and report by one agent, second check by another), under the census project's improvement protocol |
 | Cost | 3.34 dollars at API list prices: 2.21 for the code and its checks and 1.13 for the second check, both of 22 December |
